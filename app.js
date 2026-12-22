@@ -1,5 +1,8 @@
 // M.T Download — download page logic
-// Reads the release feed (schema 1) and points the button at the newest zip.
+// Reads the release feed and points the button at the newest zip.
+// Accepts both feed shapes:
+//   new: { version, zip, sha256, notes, minVersion, published, size }
+//   old: { schema, version, published, notes_ar, package:{ url, size, sha256 } }
 (function () {
   var FEED = 'https://raw.githubusercontent.com/mt-download/mt-download-updates/main/version.json';
   var RELEASES = 'https://github.com/mt-download/mt-download-updates/releases';
@@ -21,6 +24,7 @@
   }
 
   function fmtDate(iso) {
+    if (!iso) return '';
     var d = new Date(iso);
     if (isNaN(d.getTime())) return '';
     try {
@@ -44,26 +48,29 @@
       if (!r.ok) throw new Error('feed ' + r.status);
       return r.json();
     })
-    .then(function (data) {
-      var pkg = data && data.package;
-      if (!data || !data.version || !pkg || !pkg.url) throw new Error('bad feed');
+    .then(function (d) {
+      if (!d || !d.version) throw new Error('bad feed');
+      var pkg = d.package || {};
+      var url = d.zip || pkg.url;
+      if (!url) throw new Error('no download url');
 
-      pill.textContent = 'آخر نسخة ' + data.version;
+      pill.textContent = 'آخر نسخة ' + d.version;
 
       var bits = [];
-      var d = fmtDate(data.published);
-      if (d) bits.push(d);
-      var s = fmtSize(pkg.size);
-      if (s) bits.push(s);
+      var dt = fmtDate(d.published);
+      if (dt) bits.push(dt);
+      var sz = fmtSize(pkg.size || d.size);
+      if (sz) bits.push(sz);
       dateEl.textContent = bits.join(' · ');
 
-      if (notes && data.notes_ar) {
-        notes.textContent = 'الجديد: ' + data.notes_ar;
+      var note = d.notes || d.notes_ar;
+      if (notes && note) {
+        notes.textContent = 'الجديد: ' + note;
         notes.hidden = false;
       }
 
-      dl.href = pkg.url;
-      label.textContent = 'حمّل آخر نسخة ' + data.version;
+      dl.href = url;
+      label.textContent = 'حمّل آخر نسخة ' + d.version;
     })
     .catch(fallback);
 })();
