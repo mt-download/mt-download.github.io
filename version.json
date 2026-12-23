@@ -1,9 +1,9 @@
 {
-  "version": "1.14.8",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.8/M.T-Download-1.14.8.zip",
-  "sha256": "b6c6a52ffeb20816fd348b6ce6e8b137dfe7dbc5d7ed09b190d96b90909d75f2",
-  "notes": "الفيديو بيتكتب مباشرة في مجلد التحميلات؛ تقرير تشخيصي كامل وزر نسخ للسبب عند الفشل. التحديث التلقائي بيتحقق من البصمة والحجم قبل الاستبدال، وبيحتفظ بالنسخة القديمة للرجوع عند الفشل.",
+  "version": "1.14.9",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.9/M.T-Download-1.14.9.zip",
+  "sha256": "b8849890aceb802558639298631562da3f066b15d908fd437f491a9d8276986c",
+  "notes": "اختار جودة الفيديو من الخيارات المتاحة قبل التنزيل. كل خيار بيعرض حجمه، وبمجرد ما تختار، التحميل بيبدأ فورًا.",
   "minVersion": "1.10",
-  "published": "2026-12-23T07:00:03Z",
-  "size": 133884
+  "published": "2026-12-23T07:24:32Z",
+  "size": 135768
 }
