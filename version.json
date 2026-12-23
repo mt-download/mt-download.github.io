@@ -1,9 +1,9 @@
 {
-  "version": "1.14.2",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.2/M.T-Download-1.14.2.zip",
-  "sha256": "e8a2f67da695d5b3d4f3a742569547cf8a6f44664cc64fe5117a31cf375703b5",
-  "notes": "إصلاح المشكلة الأساسية: البرنامج بقى يفرّق بين لينك فيديو ولينك صفحة، ومش بينزّل صفحات الويب كأنها فيديو. ولو حطيت لينك صفحة، بيفتح المتصفح اللي جواه على نفس اللينك ويقولك دوس نزّل من جواه. وكمان زرار «نزّل» جوه نافذة المتصفح، وتنظيف أي ملفات فاسدة من مجلد التحميلات.",
+  "version": "1.14.6",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.6/M.T-Download-1.14.6.zip",
+  "sha256": "98c2cf1d5b52e9805ef2394c8587b26935c55f61b253e81fabbcb07277728c0a",
+  "notes": "إصلاح أسماء الملفات الطويلة اللي كانت بتمنع التحميل من يخلص، ورسائل أوضح لما التحميل يفشل.",
   "minVersion": "1.10",
-  "published": "2026-12-22T07:42:00Z",
-  "size": 118772
+  "published": "2026-12-23T06:16:16Z",
+  "size": 129397
 }
