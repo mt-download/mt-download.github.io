@@ -1,9 +1,9 @@
 {
-  "version": "1.14.11",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.11/M.T-Download-1.14.11.zip",
-  "sha256": "06866f1b8a4f1fccc54951ef1cb78df05ae9d4f09ff363b53609b2cead0be7f5",
-  "notes": "إصلاح تحديث المحرك ليعمل فعليًا بمساراته الصحيحة. زر «افتح المجلد» يبحث عن ملفات المهام القديمة. النافذة تفتح بحجم 400x620 وتتذكر حجمها. لم يعد العنوان يعرض خطأ تحديث محرك قديم بجانب المحرك الحالي.",
+  "version": "1.14.12",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.12/M.T-Download-1.14.12.zip",
+  "sha256": "8c304efb3fcc698c34bdbce6391d933f12e8d51b03004ef3439b3de64d24ab3b",
+  "notes": "إعادة تصميم تخطيط النافذة الرئيسية وترتيب عناصر الواجهة.",
   "minVersion": "1.10",
-  "published": "2026-12-23T08:12:00Z",
-  "size": 145654
+  "published": "2026-12-23T08:56:37Z",
+  "size": 330055
 }
