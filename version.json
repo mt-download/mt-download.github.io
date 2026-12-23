@@ -1,9 +1,9 @@
 {
-  "version": "1.14.7",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.7/M.T-Download-1.14.7.zip",
-  "sha256": "c49b1a8db3ff55292f41524dc63e20e89cf43c62d449173a070731491388e3b1",
-  "notes": "إصلاح نقل الفيديو بعد اكتمال التحميل وتنظيف اسم الملف، مع توضيح سبب فشل النقل. إصلاح فتح البرنامج من الأيقونة، والتثبيت يحافظ على المحرك والبيانات.",
+  "version": "1.14.8",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.8/M.T-Download-1.14.8.zip",
+  "sha256": "b6c6a52ffeb20816fd348b6ce6e8b137dfe7dbc5d7ed09b190d96b90909d75f2",
+  "notes": "الفيديو بيتكتب مباشرة في مجلد التحميلات؛ تقرير تشخيصي كامل وزر نسخ للسبب عند الفشل. التحديث التلقائي بيتحقق من البصمة والحجم قبل الاستبدال، وبيحتفظ بالنسخة القديمة للرجوع عند الفشل.",
   "minVersion": "1.10",
-  "published": "2026-12-23T06:37:59Z",
-  "size": 130629
+  "published": "2026-12-23T07:00:03Z",
+  "size": 133884
 }
