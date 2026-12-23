@@ -1,9 +1,9 @@
 {
-  "version": "1.14.12",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.12/M.T-Download-1.14.12.zip",
-  "sha256": "8c304efb3fcc698c34bdbce6391d933f12e8d51b03004ef3439b3de64d24ab3b",
-  "notes": "إعادة تصميم تخطيط النافذة الرئيسية وترتيب عناصر الواجهة.",
+  "version": "1.14.13",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.13/M.T-Download-1.14.13.zip",
+  "sha256": "633edb9bf9a90c8772b645b156ddc1521a6149d72d2b157cc3a14e33e35b4c40",
+  "notes": "إضافة التفعيل لبرنامج M.T Download.",
   "minVersion": "1.10",
-  "published": "2026-12-23T08:56:37Z",
-  "size": 330055
+  "published": "2026-12-23T17:12:36Z",
+  "size": 337832
 }
