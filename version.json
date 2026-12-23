@@ -1,9 +1,9 @@
 {
-  "version": "1.14.6",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.6/M.T-Download-1.14.6.zip",
-  "sha256": "98c2cf1d5b52e9805ef2394c8587b26935c55f61b253e81fabbcb07277728c0a",
-  "notes": "إصلاح أسماء الملفات الطويلة اللي كانت بتمنع التحميل من يخلص، ورسائل أوضح لما التحميل يفشل.",
+  "version": "1.14.7",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.7/M.T-Download-1.14.7.zip",
+  "sha256": "c49b1a8db3ff55292f41524dc63e20e89cf43c62d449173a070731491388e3b1",
+  "notes": "إصلاح نقل الفيديو بعد اكتمال التحميل وتنظيف اسم الملف، مع توضيح سبب فشل النقل. إصلاح فتح البرنامج من الأيقونة، والتثبيت يحافظ على المحرك والبيانات.",
   "minVersion": "1.10",
-  "published": "2026-12-23T06:16:16Z",
-  "size": 129397
+  "published": "2026-12-23T06:37:59Z",
+  "size": 130629
 }
