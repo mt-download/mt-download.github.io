@@ -1,9 +1,9 @@
 {
-  "version": "1.14.18",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.18/M.T-Download-1.14.18.zip",
-  "sha256": "5bc02b56cf0ad49eaae97793abbd92d0d068ef5382c3b24aa5ac017f3be279ce",
-  "notes": "تحسين تنزيل الروابط من مواقع مختلفة، مع دعم استخدام الإضافة في نافذة التصفح المتخفي.",
+  "version": "1.14.19",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.19/M.T-Download-1.14.19.zip",
+  "sha256": "a267d30ccc91d41e43dfb9e3a2e73fc4d8de2edaefad1cf19d1f529e0446c031",
+  "notes": "إصلاح تنزيل صفحات الصور بحيث تُحمّل كصور.",
   "minVersion": "1.10",
-  "published": "2026-12-24T06:58:09Z",
-  "size": 350760
+  "published": "2026-12-24T07:23:17Z",
+  "size": 352190
 }
