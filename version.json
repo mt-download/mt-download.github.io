@@ -1,9 +1,9 @@
 {
-  "version": "1.14.17",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.17/M.T-Download-1.14.17.zip",
-  "sha256": "4f5cab7cad08e815034da2d04f449aa8eb6e49017bd4fc6e46ddf07001f969db",
-  "notes": "تحسين التحديث والتحكم في البرنامج، وإصلاح فتح الملف من المجلد.",
+  "version": "1.14.18",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.18/M.T-Download-1.14.18.zip",
+  "sha256": "5bc02b56cf0ad49eaae97793abbd92d0d068ef5382c3b24aa5ac017f3be279ce",
+  "notes": "تحسين تنزيل الروابط من مواقع مختلفة، مع دعم استخدام الإضافة في نافذة التصفح المتخفي.",
   "minVersion": "1.10",
-  "published": "2026-12-24T06:26:23Z",
-  "size": 349775
+  "published": "2026-12-24T06:58:09Z",
+  "size": 350760
 }
