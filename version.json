@@ -1,9 +1,9 @@
 {
-  "version": "1.14.23",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.23/M.T-Download-1.14.23.zip",
-  "sha256": "d1f243e456129bc6015d2f18a5ab77c4b1067c975d85230c5d2a71a33dd225d1",
-  "notes": "تحسين عرض نص تنبيه وضع التصفح المتخفي، مع إصلاح تنزيل صور فيسبوك وإنستجرام.",
+  "version": "1.14.24",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.24/M.T-Download-1.14.24.zip",
+  "sha256": "c26e3101712c822e0f99f18dc98903576255ccff55ebdbe6c2303cbbbefffc3c",
+  "notes": "إصلاح اختيار تبويب فيسبوك الصحيح عند تنزيل الصور من نافذة التطبيق.",
   "minVersion": "1.10",
-  "published": "2026-12-24T07:49:49Z",
-  "size": 356366
+  "published": "2026-12-24T08:13:34Z",
+  "size": 356505
 }
