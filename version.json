@@ -1,9 +1,9 @@
 {
-  "version": "1.14.19",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.19/M.T-Download-1.14.19.zip",
-  "sha256": "a267d30ccc91d41e43dfb9e3a2e73fc4d8de2edaefad1cf19d1f529e0446c031",
-  "notes": "إصلاح تنزيل صفحات الصور بحيث تُحمّل كصور.",
+  "version": "1.14.21",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.21/M.T-Download-1.14.21.zip",
+  "sha256": "d761243dc9680d72ed15b53be3c7a0b3f7725c0d61e32c9d410889565d160250",
+  "notes": "تحسين تنزيل الصور من فيسبوك وإنستجرام عند فتح المنشور في المتصفح.",
   "minVersion": "1.10",
-  "published": "2026-12-24T07:23:17Z",
-  "size": 352190
+  "published": "2026-12-24T07:30:42Z",
+  "size": 356044
 }
