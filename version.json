@@ -1,9 +1,9 @@
 {
-  "version": "1.14.24",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.24/M.T-Download-1.14.24.zip",
-  "sha256": "c26e3101712c822e0f99f18dc98903576255ccff55ebdbe6c2303cbbbefffc3c",
-  "notes": "إصلاح اختيار تبويب فيسبوك الصحيح عند تنزيل الصور من نافذة التطبيق.",
+  "version": "1.14.25",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.25/M.T-Download-1.14.25.zip",
+  "sha256": "3fa9398d866e154c02c100bcf20d951ba1b94af2c04a77b5fece1b576c17b928",
+  "notes": "إصلاح تنزيل صور فيسبوك من التبويبات المفتوحة مسبقًا دون الحاجة لإعادة تحميلها، مع تحسين سجل التشخيص.",
   "minVersion": "1.10",
-  "published": "2026-12-24T08:13:34Z",
-  "size": 356505
+  "published": "2026-12-24T09:34:34Z",
+  "size": 357377
 }
