@@ -1,9 +1,9 @@
 {
-  "version": "1.14.14",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.14/M.T-Download-1.14.14.zip",
-  "sha256": "34d402befe4fe84ba94ead1d10fb801aec9da230ec4d1600017caa8c8e5ad33b",
-  "notes": "تحسين التفعيل، مع الحفاظ على الترخيص بعد تحديث البرنامج.",
+  "version": "1.14.15",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.15/M.T-Download-1.14.15.zip",
+  "sha256": "ed10fa5a911d9a72060fb8fd14ab321ee01ecff75116003699ab01faf5484575",
+  "notes": "إصلاح فتح مكان الملف بعد التنزيل، وإظهار مساره الكامل.",
   "minVersion": "1.10",
-  "published": "2026-12-24T04:54:15Z",
-  "size": 338688
+  "published": "2026-12-24T05:16:58Z",
+  "size": 340759
 }
