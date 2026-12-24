@@ -1,9 +1,9 @@
 {
-  "version": "1.14.16",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.16/M.T-Download-1.14.16.zip",
-  "sha256": "5d78b251b19450cc170c3b72ed4b9938187caa35d2ed83e814d443d601b9e059",
-  "notes": "إصلاح عرض نافذة التنزيلات عند فتحها من أيقونة شريط الأدوات، بحيث تظهر بطاقات التنزيل بدل شريط الأيقونات وشجرة التصنيفات.",
+  "version": "1.14.17",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.17/M.T-Download-1.14.17.zip",
+  "sha256": "4f5cab7cad08e815034da2d04f449aa8eb6e49017bd4fc6e46ddf07001f969db",
+  "notes": "تحسين التحديث والتحكم في البرنامج، وإصلاح فتح الملف من المجلد.",
   "minVersion": "1.10",
-  "published": "2026-12-24T05:23:15Z",
-  "size": 341047
+  "published": "2026-12-24T06:26:23Z",
+  "size": 349775
 }
