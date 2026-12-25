@@ -1,9 +1,9 @@
 {
-  "version": "1.14.25",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.25/M.T-Download-1.14.25.zip",
-  "sha256": "3fa9398d866e154c02c100bcf20d951ba1b94af2c04a77b5fece1b576c17b928",
-  "notes": "إصلاح تنزيل صور فيسبوك من التبويبات المفتوحة مسبقًا دون الحاجة لإعادة تحميلها، مع تحسين سجل التشخيص.",
+  "version": "1.14.27",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.27/M.T-Download-1.14.27.zip",
+  "sha256": "c320534fe2548a3400d6ee5564295b0477c296ee86e000f11a31031b6f27087f",
+  "notes": "إصلاح تنزيل صور فيسبوك بعد فشل المهمة، مع تحسين إصلاح الاختصارات ومسار المحرك.",
   "minVersion": "1.10",
-  "published": "2026-12-24T09:34:34Z",
-  "size": 357377
+  "published": "2026-12-25T04:44:23Z",
+  "size": 358681
 }
