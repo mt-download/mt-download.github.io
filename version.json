@@ -1,9 +1,9 @@
 {
-  "version": "1.14.28",
-  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.28/M.T-Download-1.14.28.zip",
-  "sha256": "64eb484a342f7a8401821dd33a5239b5467729a687edbcf9cfc35f6314f825d4",
-  "notes": "إصلاح تنزيل صور فيسبوك من زر التنزيل مباشرة، مع تحسين إصلاح الاختصارات ومسار المحرك.",
+  "version": "1.14.29",
+  "zip": "https://github.com/mt-download/mt-download-updates/releases/download/v1.14.29/M.T-Download-1.14.29.zip",
+  "sha256": "0cd95f6cd1702d677748e2381002ce3293e4677ec43da09c410bda372e9f8437",
+  "notes": "تيك توك: إرسال بيانات المتصفح وإعادة المحاولة بعد تحديث المحرك عند فشل الاستخراج. صور فيسبوك وإنستجرام تُقرأ من داخل الصفحة باستخدام جلستك، ورسالة الخطأ كاملة تظهر في صف المهمة والسجل.",
   "minVersion": "1.10",
-  "published": "2026-12-25T04:52:13Z",
-  "size": 359496
+  "published": "2026-12-26T09:42:02Z",
+  "size": 361587
 }
